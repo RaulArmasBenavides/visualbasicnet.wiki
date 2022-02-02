@@ -1,0 +1,1 @@
+MSTest, xUnit y nUnit son marcos de pruebas unitarias. MSTest es conocido por sus pruebas de integración y es el marco de pruebas unitarias oficial creado por Microsoft. nUnit se atribuye a las pruebas unitarias de Dot Net. xUnit está especializado en el procesamiento de 32 bits y 64 bits y es otro marco atribuido a Dot Net.
